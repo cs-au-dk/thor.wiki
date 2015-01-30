@@ -23,7 +23,7 @@
 
   Upon loading the page for the first time, the tool loads the available test cases from each of the apps. This can take a few minutes.
 
- .
+ 
 
 - Manage existing, scheduled jobs (e.g. delay, kill, prioritize) using the Kue web page on
   ```
