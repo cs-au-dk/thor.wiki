@@ -1,4 +1,4 @@
-# Setup instructions
+# Install instructions
 
 ## Step 1 on Ubuntu 14 LTS Steps (prerequisites and emulator)
 
