@@ -18,6 +18,30 @@ This step is necessary in order for the instrumentation to work on your app.
   </app>
   ```
 
-- 
+- Open the ```build.gradle``` file of your app, and add
+  ```
+  buildscript {
+    repositories {
+      mavenLocal()
+    }
+    dependencies {
+      classpath 'dk.au.cs.thor.gradle:instrumentation:1.0.0'
+    }
+  }
+
+  apply plugin: 'instrumentation'
+  ```
 
 ## Web interface
+
+- Add the following to the ```projects``` object in ```BacklogRunner/config.js```
+  ```
+  "app.package.name": {
+    srcDir: "/absolute/path/to/app/src",
+    classDir: "/absolute/path/to/app/build/intermediates/classes/debug",
+    apks: {
+      debug: "/absolute/path/to/app/build/apk/app-debug-unaligned.apk",
+      debugTest: "/absolute/path/to/app/build/apk/app-debug-test-unaligned.apk"
+    }
+  }
+  ```
