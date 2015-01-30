@@ -1,10 +1,14 @@
 # Running
 - Start the test server, by running the following commands from the ```BacklogRunner``` folder
-  ```
-  ./redis-start.sh
-  node --harmony queuedaemon.js
-  ```
-
+  - On Ubuntu 
+    ```
+    node --harmony queuedaemon.js
+    ```
+  - On Mac OS X
+    ```
+    ./redis-start.sh
+    node --harmony queuedaemon.js
+    ```
   The server hosts the web interfaces, and spawns a pool of emulators.
   The size of the emulator pool can be adjusted in the file ```BacklogRunner/config.js```.
 
