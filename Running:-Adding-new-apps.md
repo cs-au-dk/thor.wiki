@@ -6,6 +6,8 @@ A few steps is necessary in order to use Thor on new apps.
 
 This step is necessary in order for the instrumentation to work on your app.
 
+### For Espresso test suites
+
 - Open ```Instrumentation/SootAndroidInstrumentation/src/main/resources/apps.xml```, and add your new project
 
   ```
@@ -38,6 +40,10 @@ This step is necessary in order for the instrumentation to work on your app.
   ```
   ./gradlew clean assembleDebug assembleDebugTest
   ```
+
+### For Robotium test suites
+
+TBD
 
 ## Web interface
 
