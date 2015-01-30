@@ -6,7 +6,7 @@ A few steps is necessary in order to use Thor on new apps.
 
 This step is necessary in order for the instrumentation to work on your app.
 
-Note: This step is only necessary if you plan to run Thor using the redundancy reduction mode, or using the snapshot option.
+Note: The step may be skipped if you do not plan to run Thor in the redundancy reduction mode, or using the snapshot option.
 
 ### For Espresso test suites
 
