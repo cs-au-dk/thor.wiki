@@ -34,6 +34,11 @@ This step is necessary in order for the instrumentation to work on your app.
   apply plugin: 'instrumentation'
   ```
 
+- Compile your app, usually
+  ```
+  ./gradlew clean assembleDebug assembleDebugTest
+  ```
+
 ## Web interface
 
 - Add the following to the ```projects``` object in ```BacklogRunner/config.js```
