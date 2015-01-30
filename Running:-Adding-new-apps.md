@@ -43,8 +43,8 @@ This step is necessary in order for the instrumentation to work on your app.
 
 - Add the following to the ```projects``` object in ```BacklogRunner/config.js```
   ```
-  "app.package.name": {
-    srcDir: "/absolute/path/to/app/src",
+  'app.package.name': {
+    srcDir: '/absolute/path/to/app/src',
     classDir: "/absolute/path/to/app/build/intermediates/classes/debug",
     apks: {
       debug: "/absolute/path/to/app/build/apk/app-debug-unaligned.apk",
