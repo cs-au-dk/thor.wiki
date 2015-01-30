@@ -1,5 +1,7 @@
 # Configuring New Apps
 
+A few steps is necessary in order to use Thor on new apps.
+
 ## Instrumentation
 
 This step is necessary in order for the instrumentation to work on your app.
