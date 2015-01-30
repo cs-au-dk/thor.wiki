@@ -6,9 +6,8 @@ A few steps is necessary in order to use Thor on new apps.
 
 This step is necessary in order for the instrumentation to work on your app.
 
-- Open ```Instrumentation/SootAndroidInstrumentation/src/main/resources/apps.xml```
+- Open ```Instrumentation/SootAndroidInstrumentation/src/main/resources/apps.xml```, and add your new project
 
-- Add your new project to the file:
   ```
   <app id="app.package.name">
     <dirs>
