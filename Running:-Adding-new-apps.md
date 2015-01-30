@@ -6,6 +6,8 @@ A few steps is necessary in order to use Thor on new apps.
 
 This step is necessary in order for the instrumentation to work on your app.
 
+Note: This step is only necessary if you plan to run Thor using the redundancy reduction mode, or using the snapshot option.
+
 ### For Espresso test suites
 
 - Open ```Instrumentation/SootAndroidInstrumentation/src/main/resources/apps.xml```, and add your new project
@@ -46,6 +48,8 @@ This step is necessary in order for the instrumentation to work on your app.
 TBD
 
 ## Web interface
+
+This step makes your test suite available in the web interface, such that test executions can be scheduled using Thor.
 
 - Add the following to the ```projects``` object in the ```BacklogRunner/config.js``` file
 
