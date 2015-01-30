@@ -69,3 +69,9 @@ This step makes your test suite available in the web interface, such that test e
   ```
   node --harmony queuedaemon.js
   ```
+
+Note: A cache of the available tests is kept in the folder ```~/backlogOut/test-extractor```. If you add new tests to your test suite, remember to delete the cache.
+
+```
+rm -rf ~/backlogOut/test-extractor/app.package.name/
+```
