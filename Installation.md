@@ -20,22 +20,22 @@
   sudo mkdir -p /Volumes/Android4.4.3/
   sudo chown -R USERNAME /Volumes
   cd /Volumes/Android4.4.3
-  git clone https://github.com/cs-au-dk/thor.git /Volumes/Android4.4.3/androidtestingproject
+  git clone https://github.com/cs-au-dk/thor.git /Volumes/Android4.4.3/thor
   ```
 
 - Download the Android images
 
   ```
   curl www.brics.dk/thor/files/android-images.zip -o instrumented.zip
-  unzip instrumented.zip -d "/Volumes/Android4.4.3/androidtestingproject/Android/out/target/product/generic_x86"
+  unzip instrumented.zip -d "/Volumes/Android4.4.3/thor/Android/out/target/product/generic_x86"
   ```
 
 
 - Final setup
 
-  - set ```ANDROID_IMAGES_DEST_PATH``` on ```/Volumes/Android4.4.3/androidtestingproject/Android/emulator1``` into ```/home/USERNAME/android_images```
+  - set ```ANDROID_IMAGES_DEST_PATH``` on ```/Volumes/Android4.4.3/thor/Android/emulator1``` into ```/home/USERNAME/android_images```
 
-  - In your ```.bashrc``` set the ```ANDROID_HOME``` to ```/Volumes/Android4.4.3/androidtestingproject/Android```
+  - In your ```.bashrc``` set the ```ANDROID_HOME``` to ```/Volumes/Android4.4.3/thor/Android```
 
   - Run the script ```link.sh``` in the Android folder
 
