@@ -15,7 +15,7 @@
 
   Tooltips on the web page provide a description of the options available.
 
-- Manage existing, scheduled jobs (e.g. delay, kill, prioritize) using Kue web page on
+- Manage existing, scheduled jobs (e.g. delay, kill, prioritize) using the Kue web page on
   ```
   http://localhost:3043
   ```
