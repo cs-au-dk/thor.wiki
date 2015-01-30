@@ -56,6 +56,13 @@
   gradle installApp
   ```
 
+- Build the Espresso wrapper
+  
+  ```
+  cd Robotium2Espresso
+  ./gradlew install
+  ```
+
 - Build every app in the `Applications` folder
   - AnyMemo
     ```
