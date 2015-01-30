@@ -2,7 +2,7 @@
 
 A few steps is necessary in order to use Thor on new apps.
 
-## Instrumentation
+## Step 1 (instrumentation)
 
 This step is necessary in order for the instrumentation to work on your app.
 
@@ -47,7 +47,7 @@ Note: The step may be skipped if you do not plan to run Thor in the redundancy r
 
 TBD
 
-## Web interface
+## Step 2 (web interface)
 
 This step makes your test suite available in the web interface, such that test executions can be scheduled using Thor.
 
