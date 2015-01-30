@@ -21,6 +21,7 @@ This step is necessary in order for the instrumentation to work on your app.
   ```
 
 - Open the ```build.gradle``` file of your app, and add
+
   ```
   buildscript {
     repositories {
@@ -41,7 +42,7 @@ This step is necessary in order for the instrumentation to work on your app.
 
 ## Web interface
 
-- Add the following to the ```projects``` object in ```BacklogRunner/config.js```
+- Add the following to the ```projects``` object in the ```BacklogRunner/config.js``` file
 
   ```
   "app.package.name": {
@@ -52,4 +53,10 @@ This step is necessary in order for the instrumentation to work on your app.
       debugTest: "/absolute/path/to/app/build/apk/app-debug-test-unaligned.apk"
     }
   }
+  ```
+
+- Restart the queuedaemon from the ```BacklogRunner``` folder
+
+  ```
+  node --harmony queuedaemon.js
   ```
