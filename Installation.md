@@ -56,7 +56,7 @@
 - Build the instrumentation folder
   ```
   cd Instrumentation/SootAndroidInstrumentation
-  gradle installApp
+  gradle install
   ```
 
 - Build the Espresso wrapper
