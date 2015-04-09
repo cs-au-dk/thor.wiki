@@ -30,14 +30,13 @@
   unzip instrumented.zip -d /Volumes/Android4.4.3/thor/Android/out/target/product/generic_x86
   ```
 
-
 - Final setup
 
-  - set ```ANDROID_IMAGES_DEST_PATH``` on ```/Volumes/Android4.4.3/thor/Android/emulator1``` into ```/home/USERNAME/android_images```
+  - Change ```ANDROID_IMAGES_DEST_PATH``` in ```/Volumes/Android4.4.3/thor/Android/emulator1``` to ```/home/USERNAME/android_images```
 
-  - In your ```.bashrc``` set the ```ANDROID_HOME``` to ```/Volumes/Android4.4.3/thor/Android```
+  - In your ```.bashrc``` add ```ANDROID_HOME=/Volumes/Android4.4.3/thor/Android```
 
-  - Run the script ```link.sh``` in the Android folder
+  - Run the script ```init.sh``` in the Android folder
 
 ## Step 1 on Mac OS X
 
