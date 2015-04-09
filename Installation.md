@@ -19,7 +19,7 @@
 
   - Unzip the latest Android SDK from ```https://developer.android.com/sdk/index.html#Other``` to ```/home/USERNAME/android-sdk-linux```
   - Launch the Android SDK Manager: ```./home/USERNAME/android-sdk-linux/tools/android```
-  - Install ```Android SDK Build-tools 19.1.0```, ```Android 4.4.2 (API 19)```, ```Android 4.1.2 (API 16)```, ```Android Support Repository``` and ```Android Support Library``` (including other tools and SDKs that you may need)
+  - Install ```Android SDK Build-tools 19.1.0```, ```Android 5.0.1 (API 21)```, ```Android 4.4.2 (API 19)```, ```Android 4.1.2 (API 16)```, ```Android Support Repository```, ```Android Support Library```, and ```Google Repository``` (including other tools and SDKs that you may need)
 
 - Prepare the repository folder (the paths are fixed to the following)
 
