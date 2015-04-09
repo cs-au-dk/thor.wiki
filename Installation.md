@@ -2,7 +2,7 @@
 
 ## Step 1 on Ubuntu 14 LTS Steps (prerequisites and emulator)
 
-- Install the following: 
+- Installing dependencies:
 
   ```
   sudo apt-get update
