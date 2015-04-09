@@ -77,16 +77,18 @@
 - Build every app in the `Applications` folder (```/Volumes/Android4.4.3/Applications```)
   - AnyMemo
     ```
+    echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
     ./gradlew assembleFreeDebug assembleProDebugTest
     ```
 
   - Car-Cast, Numix Calculator (com.numix.calculator), Pocket Paint (Paintroid), and Pocket Code (Catroid-latest)
     ```
+    echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
     ./gradlew assembleDebug assembleDebugTest
     ```
 
-- Download the needed Node.js modules
+- Download the Node.js dependencies
     ```
-    cd BacklogRunner
+    cd /Volumes/Android4.4.3/thor/BacklogRunner
     npm install
     ```
