@@ -21,6 +21,12 @@
   - Launch the Android SDK Manager: ```./home/USERNAME/android-sdk-linux/tools/android```
   - Install ```Android SDK Build-tools 21.0.0```, ```Android SDK Build-tools 19.0.0```, ```Android 5.0.1 (API 21)```, ```Android 4.4.2 (API 19)```, ```Android 4.1.2 (API 16)```, ```Android Support Repository```, ```Android Support Library```, and ```Google Repository``` (including other tools and SDKs that you may need)
 
+- Setting up an SD card:
+  ```
+  cd /home/USERNAME/android-sdk-linux/tools
+  ./mksdcard -l mysd1 1024M /home/USERNAME/android_images/mysd1.img
+  ```
+
 - Prepare the repository folder (the paths are fixed to the following)
 
   ```
