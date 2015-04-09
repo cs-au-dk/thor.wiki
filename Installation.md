@@ -51,7 +51,7 @@
 - Build the gradle plugin
   ```
   cd GradlePlugin
-  gradle install
+  ./gradle install
   ```
 
 - Build the instrumentation folder
