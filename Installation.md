@@ -15,6 +15,13 @@
   ack-grep
   ```
 
+- Installing the Android SDK(s):
+
+  - Download the latest Android SDK from ```https://developer.android.com/sdk/index.html#Other```
+  - Unzip to ```/home/USERNAME/android-sdk-linux```
+  - Launch the Android SDK Manager: ```./home/USERNAME/android-sdk-linux/tools/android```
+  - Install the ```Android SDK Build-tools 19.1.0``` and ```Android 4.1.2 (API 16)``` (including other tools and SDKs that you may need)
+
 - Prepare the repository folder (the paths are fixed to the following)
 
   ```
