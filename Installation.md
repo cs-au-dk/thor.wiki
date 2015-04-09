@@ -19,7 +19,6 @@
   ```
   sudo mkdir -p /Volumes/Android4.4.3/
   sudo chown -R USERNAME /Volumes
-  cd /Volumes/Android4.4.3
   git clone https://github.com/cs-au-dk/thor.git /Volumes/Android4.4.3/thor
   ```
 
@@ -27,7 +26,8 @@
 
   ```
   curl www.brics.dk/thor/files/android-images.zip -o instrumented.zip
-  unzip instrumented.zip -d "/Volumes/Android4.4.3/thor/Android/out/target/product/generic_x86"
+  mkdir -p /Volumes/Android4.4.3/thor/Android/out/target/product/generic_x86
+  unzip instrumented.zip -d /Volumes/Android4.4.3/thor/Android/out/target/product/generic_x86
   ```
 
 
