@@ -56,24 +56,25 @@
 
 - Build the gradle plugin
   ```
-  cd GradlePlugin
+  cd /Volumes/Android4.4.3/GradlePlugin
   ./gradle install
   ```
 
 - Build the instrumentation folder
   ```
-  cd Instrumentation/SootAndroidInstrumentation
+  cd /Volumes/Android4.4.3/Instrumentation/SootAndroidInstrumentation
   gradle install
   ```
 
 - Build the Espresso wrapper
   
   ```
-  cd Robotium2Espresso
+  cd /Volumes/Android4.4.3/Robotium2Espresso
+  echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
   ./gradlew install
   ```
 
-- Build every app in the `Applications` folder
+- Build every app in the `Applications` folder (```/Volumes/Android4.4.3/Applications```)
   - AnyMemo
     ```
     ./gradlew assembleFreeDebug assembleProDebugTest
