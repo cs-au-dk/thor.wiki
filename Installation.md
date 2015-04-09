@@ -36,7 +36,11 @@
 
   - In your ```.bashrc``` add ```ANDROID_HOME=/Volumes/Android4.4.3/thor/Android```
 
-  - Run the script ```init.sh``` in the Android folder
+  - Run the script ```init.sh``` in the Android folder:
+    ```
+    cd /Volumes/Android4.4.3/thor/Android
+    sudo ./init.sh
+    ```
 
 ## Step 1 on Mac OS X
 
