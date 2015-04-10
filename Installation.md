@@ -6,7 +6,6 @@ Either follow the below steps, or execute [setup.sh](https://github.com/cs-au-dk
 
 ```
 curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh > setup.sh && chmod u+x setup.sh && ./setup.sh
-curl https://raw.githubusercontent.com/cs-au-dk/thor/master/env.sh > env.sh && chmod u+x env.sh && ./env.sh
 ```
 
 - Installing dependencies:
@@ -55,10 +54,22 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/env.sh > env.sh && c
     cd /Volumes/Android4.4.3/thor/Android
     sudo ./init.sh
     ```
+## Step 2 (KVM) [optional]
 
-## Step 2 (building)
+You need KVM to be set-up in order to obtain good performance of the emulator.
+To do this, you can run the script [env.sh](https://github.com/cs-au-dk/thor/blob/master/env.sh)
+
+```
+curl https://raw.githubusercontent.com/cs-au-dk/thor/master/env.sh > env.sh && chmod u+x env.sh && ./env.sh
+```
+
+## Step 3 (building)
 
 Either follow the below steps, or execute [compile.sh](https://github.com/cs-au-dk/thor/blob/master/compile.sh).
+
+```
+curl https://raw.githubusercontent.com/cs-au-dk/thor/master/compile.sh > compile.sh && chmod u+x compile.sh && ./compile.sh
+```
 
 - Build the gradle plugin
   ```
