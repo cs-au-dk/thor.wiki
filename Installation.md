@@ -55,6 +55,12 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh > setup.sh 
     sudo ./init.sh
     ```
 
+  - Download the Node.js dependencies
+    ```
+    cd /Volumes/Android4.4.3/thor/BacklogRunner
+    npm install
+    ```
+
 ## Step 2 (KVM) [optional]
 
 You need KVM to be set-up in order to obtain good performance of the emulator.
@@ -103,10 +109,4 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/compile.sh > compile
     ```
     echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
     ./gradlew assembleDebug assembleDebugTest
-    ```
-
-- Download the Node.js dependencies
-    ```
-    cd /Volumes/Android4.4.3/thor/BacklogRunner
-    npm install
     ```
