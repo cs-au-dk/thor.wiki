@@ -2,6 +2,8 @@
 
 ## Step 1 on Ubuntu 14 LTS Steps (prerequisites and emulator)
 
+Either follow the below steps, or execute [setup.sh](https://github.com/cs-au-dk/thor/blob/master/setup.sh).
+
 - Installing dependencies:
 
   ```
@@ -50,6 +52,8 @@
     ```
 
 ## Step 2 (building)
+
+Either follow the below steps, or execute [compile.sh](https://github.com/cs-au-dk/thor/blob/master/compile.sh).
 
 - Build the gradle plugin
   ```
