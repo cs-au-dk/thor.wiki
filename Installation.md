@@ -74,20 +74,20 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/compile.sh > compile
 
 - Build the gradle plugin
   ```
-  cd /Volumes/Android4.4.3/GradlePlugin
+  cd /Volumes/Android4.4.3/thor/GradlePlugin
   ./gradlew install
   ```
 
 - Build the instrumentation folder
   ```
-  cd /Volumes/Android4.4.3/Instrumentation/SootAndroidInstrumentation
+  cd /Volumes/Android4.4.3/thor/Instrumentation/SootAndroidInstrumentation
   ./gradlew install
   ```
 
 - Build the Espresso wrapper
   
   ```
-  cd /Volumes/Android4.4.3/Robotium2Espresso
+  cd /Volumes/Android4.4.3/thor/Robotium2Espresso
   echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
   ./gradlew install
   ```
