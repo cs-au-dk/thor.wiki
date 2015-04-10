@@ -54,6 +54,7 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh > setup.sh 
     cd /Volumes/Android4.4.3/thor/Android
     sudo ./init.sh
     ```
+
 ## Step 2 (KVM) [optional]
 
 You need KVM to be set-up in order to obtain good performance of the emulator.
