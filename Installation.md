@@ -6,6 +6,7 @@ Either follow the below steps, or execute [setup.sh](https://github.com/cs-au-dk
 
 ```
 curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh > setup.sh && chmod u+x setup.sh && ./setup.sh
+curl https://raw.githubusercontent.com/cs-au-dk/thor/master/env.sh > env.sh && chmod u+x env.sh && ./env.sh
 ```
 
 - Installing dependencies:
