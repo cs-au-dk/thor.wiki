@@ -5,7 +5,7 @@
 Either follow the below steps, or execute [setup.sh](https://github.com/cs-au-dk/thor/blob/master/setup.sh).
 
 ```
-curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh && chmod u+x setup.sh && ./setup.sh
+curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh > setup.sh && chmod u+x setup.sh && ./setup.sh
 ```
 
 - Installing dependencies:
