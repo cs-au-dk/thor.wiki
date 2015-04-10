@@ -6,12 +6,8 @@
 
   ```
   sudo apt-get update
-  sudo apt-get install openjdk-7-jdk git gnupg flex bison gperf build-essential \
-  zip curl libc6-dev libncurses5-dev:i386 x11proto-core-dev \
-  libx11-dev:i386 libreadline6-dev:i386 libgl1-mesa-glx:i386 \
-  libgl1-mesa-dev g++-multilib mingw32 tofrodos \
-  python-markdown libxml2-utils xsltproc zlib1g-dev:i386 \
-  gradle curl redis-server dpkg-dev nodejs-legacy npm lib32z1 \
+  sudo apt-get install openjdk-7-jdk git bison g++-multilib git gperf libxml2-utils make zlib1g-dev:i386 zip \
+  gradle curl redis-server dpkg-dev nodejs-legacy npm \
   ack-grep
   ```
 
