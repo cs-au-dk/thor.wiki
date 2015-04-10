@@ -63,13 +63,13 @@
 - Build the gradle plugin
   ```
   cd /Volumes/Android4.4.3/GradlePlugin
-  ./gradle install
+  ./gradlew install
   ```
 
 - Build the instrumentation folder
   ```
   cd /Volumes/Android4.4.3/Instrumentation/SootAndroidInstrumentation
-  gradle install
+  ./gradlew install
   ```
 
 - Build the Espresso wrapper
