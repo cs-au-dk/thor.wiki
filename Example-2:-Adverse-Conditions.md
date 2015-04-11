@@ -12,6 +12,10 @@ Contrary to in ordinary test executions (see [Example 1: Ordinary Execution](htt
 
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-suite-output.png)](http://brics.dk/thor/files/screenshots/thor-adverse-suite-output.png)
 
+By clicking on the test in the aggregation overview report (above), an individual test report incl. the specific failure is shown.
+
+In this case, an assertion checking that ```2+2=4``` failed, because the ```Pause-Stop-Destroy-Create``` event caused the calculator display to be reset (as can be seen from the [snapshot](https://github.com/cs-au-dk/thor/wiki/Example-2:-Adverse-Conditions#snapshots-experimental)).
+
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)
 
 ## Other Algorithms for Adverse Conditions
