@@ -35,4 +35,10 @@ From this we can conclude that ```testCalculatorPlus``` fails due to an injectio
 
 ## Snapshots (Experimental)
 
+Snapshots (see also [Example 1: Ordinary Execution](https://github.com/cs-au-dk/thor/wiki/Example-1:-Ordinary-Execution)) are helpful for debugging in adverse conditions, since it is easy to identify what the impact of an injection was (in cases where the effect of an injection is manifested on the UI).
+
+When triggering adverse conditions, edges corresponding to the injected events are also present in the graph. Injection that cause the UI to change will be red, and those that leave the UI unchanged will be grey.
+
+Hence, red edges indicate potential problems due to adverse conditions, and are a good source for debugging tests that fail in adverse conditions.
+
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-graph.png)](http://brics.dk/thor/files/screenshots/thor-adverse-graph.png)
