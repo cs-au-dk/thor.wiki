@@ -12,5 +12,5 @@ Once the job finishes (i.e. all the scheduled tests has finished) the following 
 
 [![The web interface of Thor](http://brics.dk/thor/files/screenshots/thor-none.png)](http://brics.dk/thor/files/screenshots/thor-none.png)
 
-![An example test output of Thor, based on Spoon](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)
-![Snapshots from the test, taken using the Thor snapshot mode](http://brics.dk/thor/files/screenshots/thor-none-graph.png)
+[![An example test output of Thor, based on Spoon](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)
+[![Snapshots from the test, taken using the Thor snapshot mode](http://brics.dk/thor/files/screenshots/thor-none-graph.png)](http://brics.dk/thor/files/screenshots/thor-none-graph.png)
