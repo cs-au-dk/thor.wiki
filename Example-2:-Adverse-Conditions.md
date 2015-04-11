@@ -10,4 +10,6 @@ Note: some event types are _experimental_. For testing the life-cycle, use ```Pa
 
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)
 
+## Snapshots (Experimental)
+
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-graph.png)](http://brics.dk/thor/files/screenshots/thor-adverse-graph.png)
