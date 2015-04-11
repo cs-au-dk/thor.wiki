@@ -18,7 +18,7 @@ In case of test failures, it is possible to click on the failed tests to obtain 
 
 [![An example test output of Thor, based on Spoon](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)
 
-The following image is a graph that displays the screens reached during the test. More precisely, a snapshot is taken at each injection site (for injection sites, see the paper, "Systematic Execution of Android Test Suites in Adverse Conditions").
+The following image is a graph that displays the screens reached during the test. More precisely, a snapshot is taken at each injection site (for injection sites, see the paper, "Systematic Execution of Android Test Suites in Adverse Conditions"). This is especially useful for debugging in adverse conditions, since it is easy to identify what the impact of an injection was (in cases where the effect of an injection is manifested on the UI).
 
 Snapshots are enabled by checking the ```Snapshot``` checkbox in the Thor web interface, and will be saved to ```~/backlogOut/graph``` (according to ```BacklogRunner/config.js```).
 
