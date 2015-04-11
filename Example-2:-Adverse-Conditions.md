@@ -18,6 +18,17 @@ In this case, an assertion checking that ```2+2=4``` failed, because the ```Paus
 
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)
 
+From the above image it can be seen that ```testCalculatorPlus``` lead to two test executions with ID's ```aggressive-0``` and ```aggressive-4```, respectively.
+
+This is because Thor re-runs tests in case of failures, potentially revealing additional failures later in the same test (see the paper "Systematic Execution of Android Test Suites in Adverse Conditions").
+
+Here, the ID's are interpreted as follows:
+
+* ```aggressive-0```: the algorithm started injecting adverse conditions from injection site #0
+* ```aggressive-0```: the algorithm started injecting adverse conditions from injection site #4
+
+From this we can conclude that ```testCalculatorPlus``` fails due to an injection of ```Pause-Stop-Destroy-Create``` at injection site #0, #1, #2, or #3 (or multiple of them). A specific injection site that causes the problem can be detected by (Failure Isolation)[https://github.com/cs-au-dk/thor/wiki/Example-3:-Failure-Isolation].
+
 ## Other Algorithms for Adverse Conditions
 
 ## Redundancy Reduction
