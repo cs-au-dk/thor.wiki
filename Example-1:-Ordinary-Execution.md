@@ -1,6 +1,6 @@
 This page shows how the Thor interface can be used to schedule ordinary test executions, i.e. without adverse conditions.
 
-The following image displays the interface of the test server, after the ```testCalculatorPlus``` test has been executed using the ```No``` algorithm, which means that no adverse conditions has been triggered during the test execution.
+The following image displays the interface of the test server (see [Running](https://github.com/cs-au-dk/thor/wiki/Running)), after the ```testCalculatorPlus``` test has been executed using the ```No``` algorithm, which means that no adverse conditions has been triggered during the test execution.
 
 The box in the top of the page represents the scheduled job. It is grey while pending or executing, and turns green ones the job has completed.
 
