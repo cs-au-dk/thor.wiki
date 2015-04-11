@@ -8,7 +8,7 @@ The box in the top of the page represents the scheduled job. It is grey while pe
 
 * The ```X```'s following ```Succeeded``` and ```Failed``` are links to the individual test results (based on [Spoon](https://github.com/square/spoon)), and show up whenever a test from the job finishes.
 
-Once the job finishes (i.e. all the scheduled tests has finished) the following links show up:
+Once the job finishes (i.e. all the scheduled tests have finished) the following links show up:
 * ```Go to aggregation```: a complete report of all tests incl. time, bug reports, etc. (again, based on [Spoon](https://github.com/square/spoon))
 * ```Go to coverage report```: a complete coverage report (assuming that coverage was enabled when building the app under test)
 
