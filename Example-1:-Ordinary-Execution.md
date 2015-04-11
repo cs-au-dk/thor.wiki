@@ -12,7 +12,7 @@ Once the job finishes (i.e. all the scheduled tests have finished) the following
 * ```Go to aggregation```: a complete report of all tests incl. time, bug reports, etc. (again, based on [Spoon](https://github.com/square/spoon))
 * ```Go to coverage report```: a complete coverage report (assuming that coverage was enabled when building the app under test)
 
-The following image shows the aggregation overview report of ```testCalculatorPlus```, which executed in 7 seconds. In case multiple tests have been executed, their results would also be depicted on this screen.
+The following image shows the aggregation overview report of ```testCalculatorPlus```, which executed in 7 seconds. In case multiple tests have been executed, their results would also be depicted on this screen. Aggregation reports are stored in ```~/backlogOut/aggregates``` (according to ```BacklogRunner/config.js```), but are also served by the test web server.
 
 In case of test failures, it is possible to click on the failed tests to obtain an individual test report with details on the failure (see [Example 2: Adverse Conditions](https://github.com/cs-au-dk/thor/wiki/Example-2:-Adverse-Conditions)).
 
