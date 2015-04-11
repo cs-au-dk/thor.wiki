@@ -10,7 +10,7 @@ Once the job finishes (i.e. all the scheduled tests has finished) the following 
 * ```Go to aggregation```: a complete report of all tests incl. time, bug reports, etc. (again, based on [Spoon](https://github.com/square/spoon))
 * ```Go to coverage report```: a complete coverage report (assuming that coverage was enabled when building the app under test)
 
-[![abc](http://brics.dk/thor/files/screenshots/thor-none.png)](http://brics.dk/thor/files/screenshots/thor-none.png)
+[![The web interface of Thor](http://brics.dk/thor/files/screenshots/thor-none.png)](http://brics.dk/thor/files/screenshots/thor-none.png)
 
-![](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)
-![](http://brics.dk/thor/files/screenshots/thor-none-graph.png)
+![An example test output of Thor, based on Spoon](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)
+![Snapshots from the test, taken using the Thor snapshot mode](http://brics.dk/thor/files/screenshots/thor-none-graph.png)
