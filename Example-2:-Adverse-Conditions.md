@@ -18,7 +18,7 @@ In this case, an assertion checking that ```2+2=4``` failed, because the ```Paus
 
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)
 
-From the above image it can be seen that ```testCalculatorPlus``` lead to two test executions with ID's ```aggressive-0``` and ```aggressive-4```, respectively. (Hence the significant increase of execution time, compared to [Example 1: Ordinary Execution](https://github.com/cs-au-dk/thor/wiki/Example-1%3A-Ordinary-Execution): 19 seconds vs 7 seconds)
+From the above image it can be seen that ```testCalculatorPlus``` lead to two test executions with ID's ```aggressive-0``` and ```aggressive-4```, respectively. (Hence the significant increase of execution time, compared to [Example 1: Ordinary Execution](https://github.com/cs-au-dk/thor/wiki/Example-1%3A-Ordinary-Execution): 19 seconds vs 7 seconds.)
 
 This is because Thor re-runs tests in case of failures, potentially revealing additional failures later in the same test (see the paper "Systematic Execution of Android Test Suites in Adverse Conditions").
 
@@ -37,7 +37,15 @@ A number of other algorithms also trigger adverse conditions:
 
 * ```Yes, all events in different```: Triggers the selected event type in all injection sites, but performing only _one_ injection per test case, and hence cause a test case with _X_ injection sites to be executed _X_ times.
 
+* ```Yes, single```: Triggers the select event type in the specified injection site.
+
 ## Redundancy Reduction
+
+When executing many tests, a lot of redundant event injections are potentially being performed. The _redundancy reduction extension_ is a heuristic that attempts to ignore injections that are redundant (see "Systematic Execution of Android Test Suites in Adverse Conditions"), and can be enabled by checking the ```Abstract state cache``` option.
+
+The default state abstraction is the option ```Using view hierarchy```, that uses an abstraction of the view hierarchy for comparing states.
+
+For comparison, it is also possible to rely on actual screenshots (experimental), by checking ```Using bitmap```.
 
 ## Snapshots (Experimental)
 
