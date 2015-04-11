@@ -4,7 +4,7 @@ The following image displays the interface of the test server (see [Running](htt
 
 The box in the top of the page represents the scheduled job. It is grey while pending or executing, and turns green ones the job has completed.
 
-* The ```X```'s following ```Succeeded``` and ```Failed``` are links to the individual test results, and show up whenever a test from the job finishes.
+* The ```X```'s following ```Succeeded``` and ```Failed``` are links to the individual test results (based on [Spoon](https://github.com/square/spoon)), and show up whenever a test from the job finishes.
 
 Once the job finishes (i.e. all the scheduled tests has finished) the following links show up:
 * ```Go to aggregation```: a complete report of all tests (incl. time, bug reports, etc.)
