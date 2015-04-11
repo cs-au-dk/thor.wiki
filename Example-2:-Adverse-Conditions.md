@@ -10,6 +10,8 @@ Note: some event types are _experimental_. For testing the life-cycle, use ```Pa
 
 [![](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)](http://brics.dk/thor/files/screenshots/thor-adverse-test-output.png)
 
+## Other Algorithms for Adverse Conditions
+
 ## Redundancy Reduction
 
 ## Snapshots (Experimental)
