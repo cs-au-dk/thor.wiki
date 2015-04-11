@@ -1,5 +1,16 @@
-This page shows how the Thor interface is used to schedule ordinary executions, i.e. without adverse conditions.
+This page shows how the Thor interface can be used to schedule ordinary test executions, i.e. without adverse conditions.
 
-![](http://brics.dk/thor/files/screenshots/thor-none.png)
+The following image displays the interface of the test server, after the ```testCalculatorPlus``` test has been executed using the ```No``` algorithm, which means that no adverse conditions has been triggered during the test execution.
+
+The box in the top of the page represents the scheduled job. It is grey while pending or executing, and turns green ones the job has completed.
+
+* The ```X```'s following ```Succeeded``` and ```Failed``` are links to the individual test results, and show up whenever a test from the job finishes.
+
+Once the job finishes (i.e. all the scheduled tests has finished) the following links show up:
+* ```Go to aggregation```: a complete report of all tests (incl. time, bug reports, etc.)
+* ```Go to coverage report```: a complete coverage report (assuming that coverage was enabled when building the app under test)
+
+[![](http://brics.dk/thor/files/screenshots/thor-none.png)](http://brics.dk/thor/files/screenshots/thor-none.png)
+
 ![](http://brics.dk/thor/files/screenshots/thor-none-suite-output.png)
 ![](http://brics.dk/thor/files/screenshots/thor-none-graph.png)
