@@ -25,7 +25,7 @@ This is because Thor re-runs tests in case of failures, potentially revealing ad
 Here, the ID's are interpreted as follows:
 
 * ```aggressive-0```: adverse conditions were injected from injection site #0
-* ```aggressive-0```: adverse conditions were injected from injection site #4
+* ```aggressive-4```: adverse conditions were injected from injection site #4
 
 From this we can conclude that ```testCalculatorPlus``` fails due to an injection of ```Pause-Stop-Destroy-Create``` at injection site #0, #1, #2, or #3 (or multiple of them). A specific injection site that causes the problem can be detected by (Failure Isolation)[https://github.com/cs-au-dk/thor/wiki/Example-3:-Failure-Isolation].
 
