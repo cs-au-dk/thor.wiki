@@ -102,7 +102,7 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/compile.sh > compile
   - AnyMemo
     ```
     echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
-    ./gradlew assembleFreeDebug assembleProDebugTest
+    ./gradlew assembleProDebug assembleProDebugTest
     ```
 
   - Car-Cast, Numix Calculator (com.numix.calculator), Pocket Paint (Paintroid), and Pocket Code (Catroid-latest)
