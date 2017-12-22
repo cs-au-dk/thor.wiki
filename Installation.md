@@ -11,8 +11,9 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/setup.sh > setup.sh 
 - Installing dependencies:
 
   ```
+  sudo add-apt-repository ppa:openjdk-r/ppa
   sudo apt-get update
-  sudo apt-get install openjdk-7-jdk git bison g++-multilib git gperf libxml2-utils make zlib1g-dev:i386 zip \
+  sudo apt-get install openjdk-7-jdk openjdk-8-jdk git bison g++-multilib git gperf libxml2-utils make zlib1g-dev:i386 zip \
   gradle curl redis-server dpkg-dev nodejs-legacy npm \
   ack-grep
   ```
@@ -92,6 +93,8 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/compile.sh > compile
 
 - Build the Espresso wrapper
   
+  Temporarily switch to Java 8 using `sudo update-alternatives --config java`, while executing the following steps:
+
   ```
   cd /Volumes/Android4.4.3/thor/Robotium2Espresso
   echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
