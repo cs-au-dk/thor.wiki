@@ -98,7 +98,7 @@ curl https://raw.githubusercontent.com/cs-au-dk/thor/master/compile.sh > compile
   ./gradlew install
   ```
 
-- Build every app in the `Applications` folder (```/Volumes/Android4.4.3/Applications```)
+- Build every app in the `Applications` folder (```/Volumes/Android4.4.3/thor/Applications```)
   - AnyMemo
     ```
     echo "sdk.dir=/home/USERNAME/android-sdk-linux" >> local.properties
